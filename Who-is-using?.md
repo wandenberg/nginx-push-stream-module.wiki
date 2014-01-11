@@ -10,3 +10,14 @@ More information on the implementation and usage is in this [blog post](http://b
 Find more information in this training [course](http://www.bitrixsoft.com/support/training/course/index.php?COURSE_ID=26&LESSON_ID=5144)
 
 Some samples and screenshots to illustrate the real benefits of using the module this [blog post](http://www.bitrixsoft.com/company/blog/news/why-configure-pushpull.php)
+
+
+## Cackle:
+
+[Cackle](http://cackle.me) uses the module for [Cackle Comment System](http://cackle.me/welcome#comment) and [Cackle Live Chat](http://cackle.me/welcome#chat).
+
+Cackle Comment is a real-time comment system with the ability to login via popular social networks such as Google+, Facebook, Twitter, LinkedIn, Vkontakte, Odnoklassniki, Mail.ru and many others.
+ 
+Cackle Live Chat is system for start conversation with your website clients.
+ 
+We use nginx-push-stream for real-time updating comments wall (for submit, edit, vote, remove comments by users) and sending chat messages on 26000 sites. Everyday it supports about 100000 subscribers without loss of messages or any other problems. This is the best solution for real production environment!
