@@ -21,3 +21,10 @@ Cackle Comment is a real-time comment system with the ability to login via popul
 Cackle Live Chat is system for start conversation with your website clients.
  
 We use nginx-push-stream for real-time updating comments wall (for submit, edit, vote, remove comments by users) and sending chat messages on 26000 sites. Everyday it supports about 100000 subscribers without loss of messages or any other problems. This is the best solution for real production environment!
+
+## globo.com:
+
+[globo.com](http://globo.com) uses nginx-push-stream extensively. A few use cases worth to mention are:
+
+### Live Thumbs on Live Video Streaming
+In order to provide an animated thumbnail (mjpeg stream) for any given live video [globo.com](http://www.globo.com) broadcasts online, nginx-push-stream module is used in conjunction with [Live Thumbs](https://github.com/jbochi/live_thumb). Live streams are a vital part of globo.com business strategy, and nginx-push-stream enables us to deliver a very high-quality user experience.
