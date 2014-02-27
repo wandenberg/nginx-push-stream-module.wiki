@@ -28,3 +28,6 @@ We use nginx-push-stream for real-time updating comments wall (for submit, edit,
 
 ### Live Thumbs on Live Video Streaming
 In order to provide an animated thumbnail (mjpeg stream) for any given live video [globo.com](http://www.globo.com) broadcasts online, nginx-push-stream module is used in conjunction with [Live Thumbs](https://github.com/jbochi/live_thumb). Live streams are a vital part of globo.com business strategy, and nginx-push-stream enables us to deliver a very high-quality user experience.
+
+## PriceMatch
+[PriceMatch](https://www.pricematch.travel) uses nginx-push-stream to deliver real-time data to clients.
