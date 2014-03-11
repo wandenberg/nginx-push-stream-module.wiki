@@ -1,3 +1,6 @@
+## BIPS
+[BIPS](https://bips.me/) uses nginx-push-stream to allow notifications to customers when a Bitcoin payment is made to an invoice.
+
 ## FastMail.FM and My Opera Mail
 
 [FastMail.FM](http://www.fastmail.fm) and [My Opera Mail](http://mail.opera.com) use the module to allow real time notifications of new email in their web interface. 
