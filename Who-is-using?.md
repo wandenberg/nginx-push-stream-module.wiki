@@ -37,3 +37,7 @@ In order to provide an animated thumbnail (mjpeg stream) for any given live vide
 
 ## Disqus
 [Disqus](http://www.disqus.com) uses nginx-push-stream to deliver real-time comment feed updates.  There's an [article over at High Scalability](http://highscalability.com/blog/2014/4/28/how-disqus-went-realtime-with-165k-messages-per-second-and-l.html) about their architecture.
+
+## iCracked
+
+[iCracked](https://www.iCracked.com) uses nginx-push-stream to provide real-time event data to our monitoring tools.
