@@ -1,3 +1,6 @@
+## Natune.net
+[Natune.net Forums](https://natune.net/sternzeichen/forum/) uses nginx-push-stream for instant private message notifications.
+
 ## BIPS
 [BIPS](https://bips.me/) uses nginx-push-stream to allow notifications to customers when a Bitcoin payment is made to an invoice.
 
