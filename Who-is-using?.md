@@ -1,3 +1,7 @@
+## LiveAgent
+[Live Chat software](https://www.ladesk.com/) uses nginx-push-stream for instant delivery of chat messages between support agent and visitor.
+
+
 ## Natune.net
 [Natune.net Forums](https://natune.net/sternzeichen/forum/) uses nginx-push-stream for instant private message notifications.
 
