@@ -48,3 +48,9 @@ In order to provide an animated thumbnail (mjpeg stream) for any given live vide
 ## iCracked
 
 [iCracked](https://www.iCracked.com) uses nginx-push-stream to provide real-time event data to our monitoring tools.
+
+## Taggler
+
+[Taggler](https://taggler.com) uses nginx-push-stream-module to propagate messages sent through our chat client.
+
+Taggler is the online marketplace for custom apparel. Users post their custom shirt orders to our site and receive free quotes from printers within 24 hours. They then pick the printer that they want to work with and utilize live messaging to finalize the details of their order.
