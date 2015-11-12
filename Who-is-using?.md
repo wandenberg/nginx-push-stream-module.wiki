@@ -54,3 +54,10 @@ In order to provide an animated thumbnail (mjpeg stream) for any given live vide
 [Taggler](https://taggler.com) uses nginx-push-stream-module to propagate messages sent through our chat client.
 
 Taggler is the online marketplace for custom apparel. Users post their custom shirt orders to our site and receive free quotes from printers within 24 hours. They then pick the printer that they want to work with and utilize live messaging to finalize the details of their order.
+
+## Seedr
+
+[Seedr](https://www.seedr.cc) uses nginx-push-stream-module to send clients notifications about recent successful downloads/converts to website users, our extension and future apps.
+The use of the module supersedes our PHP implementation to reduce the server memory footprint.
+
+Seedr is an easy way to fetch media and large files online. It currently supports download and playback of torrents, and in the future will support downloading from multiple sources and data mount points.
