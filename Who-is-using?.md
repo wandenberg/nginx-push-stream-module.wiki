@@ -61,3 +61,9 @@ Taggler is the online marketplace for custom apparel. Users post their custom sh
 The use of the module supersedes our PHP implementation to reduce the server memory footprint.
 
 Seedr is an easy way to fetch media and large files online. It currently supports download and playback of torrents, and in the future will support downloading from multiple sources and data mount points.
+
+
+## Panda O.S.
+[Panda O.S.](http://www.panda-os.com) uses nginx-push-stream-module to stream a live video feed to mobile device browsers with zero-latency via Websockets. The nginx-push-stream-module is also tightly integrated into the Bamboo Video Platform which is the flagship product of Panda O.S.
+
+Panda O.S. is a technology company based in Tel-Aviv, Israel, specializing in Online Video solutions including Streaming, delivery, and customized solutions. The Bamboo Video Portal (http://www.bamboo-video.com) is an out-of-the-box end-to-end Video Platform solution including a dynamic multi-screen UI, and a robust and flexible backend API.
