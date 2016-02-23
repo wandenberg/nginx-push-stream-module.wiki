@@ -67,3 +67,8 @@ Seedr is an easy way to fetch media and large files online. It currently support
 [Panda O.S.](http://www.panda-os.com) uses nginx-push-stream-module to stream a live video feed to mobile device browsers with zero-latency via Websockets. The nginx-push-stream-module is also tightly integrated into the Bamboo Video Platform which is the flagship product of Panda O.S.
 
 Panda O.S. is a technology company based in Tel-Aviv, Israel, specializing in Online Video solutions including Streaming, delivery, and customized solutions. The Bamboo Video Portal (http://www.bamboo-video.com) is an out-of-the-box end-to-end Video Platform solution including a dynamic multi-screen UI, and a robust and flexible backend API.
+
+## RuneAudio
+[RuneAudio](http://www.runeaudio.com/) uses nginx-push-stream-module to real-time update clients UI playback status and send notifications about other server-side events.
+
+RuneAudio is a free and open source software that turns embedded hardware into Hi-Fi music players, making them perform as high fidelity digital sources. It's a system based on a custom-built Linux distribution, which has been specifically tailored around the scope of high quality music playback. Unused aspects of the typical operating system have been stripped away. Many system parameters have been tweaked to optimize the performance and get the best results possible from the hardware.
